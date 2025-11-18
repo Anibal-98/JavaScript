@@ -1,4 +1,5 @@
 // Se pide un algoritmo que lea dos números desde teclado e indique cuál de los dos es el mayor.
+const prompt = require('prompt-sync')();
 let num1 = parseFloat(prompt("Introduce el primer número:"));
 let num2 = parseFloat(prompt("Introduce el segundo número:"));
 

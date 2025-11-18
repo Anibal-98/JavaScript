@@ -1,6 +1,6 @@
 // Se pide un algoritmo que lea dos números desde teclado e indique cuál de los dos es el mayor, o si son iguales.
 
-
+const prompt = require('prompt-sync')();
 let num1 = prompt("Introduce el primer número:");
 let num2 = prompt("Introduce el segundo número:");
 

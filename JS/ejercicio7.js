@@ -1,6 +1,6 @@
 //Programa que calcula el total a pagar aplicando un descuento del 15% en octubre
 
-
+const prompt = require('prompt-sync')();
 let mes = prompt("Introduce el mes de la compra:");
 let importe = prompt("Introduce el importe total de la compra:");
 

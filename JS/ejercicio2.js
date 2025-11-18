@@ -1,5 +1,5 @@
 // Se pide un algoritmo que lea dos números desde teclado, calculando y escribiendo en pantalla el valor de su suma, resta, producto y división.
-
+const prompt = require('prompt-sync')();
 
 let num1 = parseFloat(prompt("Introduce el primer número:"));
 let num2 = parseFloat(prompt("Introduce el segundo número:"));
