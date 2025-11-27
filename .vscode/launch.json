@@ -8,7 +8,9 @@
       "skipFiles": [
         "<node_internals>/**"
       ],
-      "program": "${workspaceFolder}"
+     "program": "${file}",
+            "console": "integratedTerminal",
+            "runtimeExecutable": "node"
     }
   ]
 }
